@@ -1,0 +1,21 @@
+{
+  "name": "GASHA Design System",
+  "id": "gasha-design-system",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  },
+  "menu": [
+    {
+      "name": "Analyze & Break Down Design",
+      "command": "analyze"
+    },
+    {
+      "name": "Create from Parts",
+      "command": "createFromParts"
+    }
+  ]
+}
